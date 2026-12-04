@@ -15,6 +15,6 @@ gem 'dotenv', '~> 2.8'
 
 gem "sinatra-cors", "~> 1.2"
 
-gem "activesupport", "~> 7.2"
+gem "activesupport", "~> 8.0"
 
 gem "jwt", "~> 3.2"
