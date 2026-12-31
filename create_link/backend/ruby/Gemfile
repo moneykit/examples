@@ -9,7 +9,7 @@ gem 'sinatra', '~> 4.2'
 
 gem 'rubocop', '~> 1.50', group: :development
 
-gem 'debug', '~> 1.11', group: :development
+gem 'debug', '~> 1.13', group: :development
 
 gem 'dotenv', '~> 2.8'
 
